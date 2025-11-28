@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration & Event Calendar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+        .container {
+            display: flex;
+            gap: 40px;
+        }
+        .feature-box {
+            padding: 20px;
+            border: 1px solid #ddd;
+            width: 45%;
+            border-radius: 8px;
+        }
+        h2 {
+            margin-top: 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+        }
+        th {
+            background: #f5f5f5;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Student Portal</h1>
+
+    <div class="container">
+
+        <!-- Feature 1: Course Registration -->
+        <div class="feature-box">
+            <h2>Course Registration</h2>
+
+            <form>
+                <label for="studentName">Student Name:</label><br>
+                <input type="text" id="studentName" name="studentName"><br><br>
+
+                <label for="course">Select Course:</label><br>
+                <select id="course" name="course">
+                    <option>Web Development</option>
+                    <option>Data Science</option>
+                    <option>Cyber Security</option>
+                    <option>AI & Machine Learning</option>
+                </select><br><br>
+
+                <button type="submit">Register</button>
+            </form>
+        </div>
+
+        <!-- Feature 2: Event Calendar -->
+        <div class="feature-box">
+            <h2>Event Calendar</h2>
+
+            <table>
+                <tr>
+                    <th>Date</th>
+                    <th>Event</th>
+                </tr>
+                <tr>
+                    <td>2025-01-15</td>
+                    <td>Orientation Day</td>
+                </tr>
+                <tr>
+                    <td>2025-02-10</td>
+                    <td>Tech Workshop</td>
+                </tr>
+                <tr>
+                    <td>2025-03-05</td>
+                    <td>Hackathon</td>
+                </tr>
+            </table>
+        </div>
+
+    </div>
+
+</body>
+</html>
